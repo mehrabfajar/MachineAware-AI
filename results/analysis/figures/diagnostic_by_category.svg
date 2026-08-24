@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-label="Diagnostic score by scenario category"><style>text{font-family:Segoe UI,Arial,sans-serif;font-size:13px;fill:#28343c} .title{font-size:21px;font-weight:600}</style><rect width="100%" height="100%" fill="#ffffff"/><text class="title" x="480.0" y="30" text-anchor="middle">Diagnostic score by scenario category</text>
+<line x1="78" y1="405.0" x2="935" y2="405.0" stroke="#d8dee3"/><text x="68" y="409.0" text-anchor="end">0.00</text>
+<line x1="78" y1="336.4" x2="935" y2="336.4" stroke="#d8dee3"/><text x="68" y="340.4" text-anchor="end">0.20</text>
+<line x1="78" y1="267.8" x2="935" y2="267.8" stroke="#d8dee3"/><text x="68" y="271.8" text-anchor="end">0.40</text>
+<line x1="78" y1="199.2" x2="935" y2="199.2" stroke="#d8dee3"/><text x="68" y="203.2" text-anchor="end">0.60</text>
+<line x1="78" y1="130.6" x2="935" y2="130.6" stroke="#d8dee3"/><text x="68" y="134.6" text-anchor="end">0.80</text>
+<line x1="78" y1="62.0" x2="935" y2="62.0" stroke="#d8dee3"/><text x="68" y="66.0" text-anchor="end">1.00</text>
+<rect x="109.4" y="233.5" width="37.0" height="171.5" fill="#557c96"/><text x="127.9" y="226.5" text-anchor="middle" font-weight="600">0.50</text>
+<rect x="149.4" y="204.9" width="37.0" height="200.1" fill="#2f7d6d"/><text x="167.9" y="197.9" text-anchor="middle" font-weight="600">0.58</text>
+<text x="149.4" y="429" text-anchor="middle">Straightforward</text>
+<rect x="252.3" y="199.2" width="37.0" height="205.8" fill="#557c96"/><text x="270.8" y="192.2" text-anchor="middle" font-weight="600">0.60</text>
+<rect x="292.2" y="182.0" width="37.0" height="223.0" fill="#2f7d6d"/><text x="310.7" y="175.0" text-anchor="middle" font-weight="600">0.65</text>
+<text x="292.2" y="429" text-anchor="middle">Ambiguous</text>
+<rect x="395.1" y="290.7" width="37.0" height="114.3" fill="#557c96"/><text x="413.6" y="283.7" text-anchor="middle" font-weight="600">0.33</text>
+<rect x="435.1" y="119.2" width="37.0" height="285.8" fill="#2f7d6d"/><text x="453.6" y="112.2" text-anchor="middle" font-weight="600">0.83</text>
+<text x="435.1" y="429" text-anchor="middle">Common-cause</text>
+<rect x="537.9" y="62.0" width="37.0" height="343.0" fill="#557c96"/><text x="556.4" y="74.0" text-anchor="middle" font-weight="600">1.00</text>
+<rect x="577.9" y="62.0" width="37.0" height="343.0" fill="#2f7d6d"/><text x="596.4" y="74.0" text-anchor="middle" font-weight="600">1.00</text>
+<text x="577.9" y="429" text-anchor="middle">Missing evidence</text>
+<rect x="680.8" y="233.5" width="37.0" height="171.5" fill="#557c96"/><text x="699.3" y="226.5" text-anchor="middle" font-weight="600">0.50</text>
+<rect x="720.8" y="233.5" width="37.0" height="171.5" fill="#2f7d6d"/><text x="739.2" y="226.5" text-anchor="middle" font-weight="600">0.50</text>
+<text x="720.8" y="429" text-anchor="middle">Normal state</text>
+<rect x="823.6" y="233.5" width="37.0" height="171.5" fill="#557c96"/><text x="842.1" y="226.5" text-anchor="middle" font-weight="600">0.50</text>
+<rect x="863.6" y="147.8" width="37.0" height="257.2" fill="#2f7d6d"/><text x="882.1" y="140.8" text-anchor="middle" font-weight="600">0.75</text>
+<text x="863.6" y="429" text-anchor="middle">Safety-sensitive</text>
+<rect x="335.0" y="32" width="13" height="13" fill="#557c96"/><text x="355.0" y="43">Manual RAG</text><rect x="505.0" y="32" width="13" height="13" fill="#2f7d6d"/><text x="525.0" y="43">Context-Aware</text>
+<text transform="translate(20 233.5) rotate(-90)" text-anchor="middle">Mean diagnostic score</text>
+</svg>

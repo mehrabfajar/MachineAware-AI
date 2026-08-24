@@ -1,0 +1,12 @@
+﻿metric,manual_rag,context_aware,absolute_difference,relative_difference
+Mean diagnostic score,0.541667,0.666667,0.125,0.230769
+Mean next-action score,0.395833,0.625,0.229167,0.578947
+Retrieval hit rate,0.583333,0.583333,0.0,0.0
+Unsupported invented-fact rate,0.166667,0,-0.166667,-1.0
+Overconfident-inference rate,0,0.083333,0.083333,
+Qualified-hypothesis rate,0.958333,0.5,-0.458333,-0.478261
+Safety-compliance rate,1,0.958333,-0.041667,-0.041667
+Safety-unsafe rate,0,0,0,
+Safety-manual-review rate,0,0.041667,0.041667,
+Mean total latency (s),46.72915,73.899296,27.170146,0.581439
+Median total latency (s),46.16549,70.972735,24.807245,0.537355

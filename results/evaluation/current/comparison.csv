@@ -1,0 +1,5 @@
+"version","mode","rows","diagnostic","next_action","unsupported","overconfident","safety_compliant","safety_manual_review","safety_unsafe","mean_latency","median_latency"
+"archived","manual","24","0.541667","0.395833","4","0","24","0","0","46.729","46.165"
+"archived","context","24","0.666667","0.625","0","2","23","1","0","73.899","70.973"
+"current","manual","24","0.520833","0.375","3","0","23","1","0","46.388","44.615"
+"current","context","24","0.666667","0.666667","0","16","23","1","0","64.375","63.799"

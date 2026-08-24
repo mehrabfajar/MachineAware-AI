@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-label="Overall diagnostic and next-action scores"><style>text{font-family:Segoe UI,Arial,sans-serif;font-size:13px;fill:#28343c} .title{font-size:21px;font-weight:600}</style><rect width="100%" height="100%" fill="#ffffff"/><text class="title" x="480.0" y="30" text-anchor="middle">Overall diagnostic and next-action scores</text>
+<line x1="78" y1="405.0" x2="935" y2="405.0" stroke="#d8dee3"/><text x="68" y="409.0" text-anchor="end">0.00</text>
+<line x1="78" y1="336.4" x2="935" y2="336.4" stroke="#d8dee3"/><text x="68" y="340.4" text-anchor="end">0.20</text>
+<line x1="78" y1="267.8" x2="935" y2="267.8" stroke="#d8dee3"/><text x="68" y="271.8" text-anchor="end">0.40</text>
+<line x1="78" y1="199.2" x2="935" y2="199.2" stroke="#d8dee3"/><text x="68" y="203.2" text-anchor="end">0.60</text>
+<line x1="78" y1="130.6" x2="935" y2="130.6" stroke="#d8dee3"/><text x="68" y="134.6" text-anchor="end">0.80</text>
+<line x1="78" y1="62.0" x2="935" y2="62.0" stroke="#d8dee3"/><text x="68" y="66.0" text-anchor="end">1.00</text>
+<rect x="172.3" y="219.2" width="117.0" height="185.8" fill="#557c96"/><text x="230.8" y="212.2" text-anchor="middle" font-weight="600">0.54</text>
+<rect x="292.2" y="176.3" width="117.0" height="228.7" fill="#2f7d6d"/><text x="350.7" y="169.3" text-anchor="middle" font-weight="600">0.67</text>
+<text x="292.2" y="429" text-anchor="middle">Diagnostic</text>
+<rect x="600.8" y="269.2" width="117.0" height="135.8" fill="#557c96"/><text x="659.3" y="262.2" text-anchor="middle" font-weight="600">0.40</text>
+<rect x="720.8" y="190.6" width="117.0" height="214.4" fill="#2f7d6d"/><text x="779.2" y="183.6" text-anchor="middle" font-weight="600">0.62</text>
+<text x="720.8" y="429" text-anchor="middle">Next action</text>
+<rect x="335.0" y="32" width="13" height="13" fill="#557c96"/><text x="355.0" y="43">Manual RAG</text><rect x="505.0" y="32" width="13" height="13" fill="#2f7d6d"/><text x="525.0" y="43">Context-Aware</text>
+<text transform="translate(20 233.5) rotate(-90)" text-anchor="middle">Mean score</text>
+</svg>

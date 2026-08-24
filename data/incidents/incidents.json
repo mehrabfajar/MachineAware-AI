@@ -1,0 +1,479 @@
+[
+  {
+    "incident_id": "INC-001",
+    "timestamp": "2025-01-01T10:15:00Z",
+    "machine_id": "MA200-01",
+    "alarm_code": "SAFETY_A17",
+    "symptoms": "Door shown closed; S12 inactive; network healthy",
+    "relevant_machine_state": {
+      "safety_door_closed": true,
+      "sensor_S12": false,
+      "network_status": "OK"
+    },
+    "confirmed_root_cause": "S12 bracket shifted after vibration",
+    "action_taken": "Inspected and realigned S12; verified latch gap",
+    "outcome": "Safety chain reset and AUTO start restored",
+    "operator_notes": "Intermittent before alignment",
+    "validated": true
+  },
+  {
+    "incident_id": "INC-002",
+    "timestamp": "2025-01-02T10:15:00Z",
+    "machine_id": "MA200-01",
+    "alarm_code": "SAFETY_A17",
+    "symptoms": "Door open indication and S12 inactive",
+    "relevant_machine_state": {
+      "safety_door_closed": false,
+      "sensor_S12": false
+    },
+    "confirmed_root_cause": "Load door not fully closed",
+    "action_taken": "Removed obstruction and fully closed door",
+    "outcome": "Interlock restored",
+    "operator_notes": "Chip trapped at door seal",
+    "validated": true
+  },
+  {
+    "incident_id": "INC-003",
+    "timestamp": "2025-01-03T10:15:00Z",
+    "machine_id": "MA200-01",
+    "alarm_code": "SAFETY_A17",
+    "symptoms": "Door closed; S12 flickers",
+    "relevant_machine_state": {
+      "safety_door_closed": true,
+      "sensor_S12": false
+    },
+    "confirmed_root_cause": "Loose S12 connector",
+    "action_taken": "Reseated and secured connector",
+    "outcome": "Stable latch signal restored",
+    "operator_notes": "Fault changed when cable moved",
+    "validated": true
+  },
+  {
+    "incident_id": "INC-004",
+    "timestamp": "2025-02-04T10:15:00Z",
+    "machine_id": "MA200-01",
+    "alarm_code": "SAFETY_A17",
+    "symptoms": "Door closed and S12 active; reset would not complete",
+    "relevant_machine_state": {
+      "safety_door_closed": true,
+      "sensor_S12": true,
+      "safety_reset_required": true
+    },
+    "confirmed_root_cause": "Safety reset sequence incomplete",
+    "action_taken": "Performed documented reset after area check",
+    "outcome": "Start permissive restored",
+    "operator_notes": "No hardware replacement",
+    "validated": true
+  },
+  {
+    "incident_id": "INC-005",
+    "timestamp": "2025-02-05T10:15:00Z",
+    "machine_id": "MA200-01",
+    "alarm_code": "SAFETY_A18",
+    "symptoms": "E-stop flag active",
+    "relevant_machine_state": {
+      "emergency_stop": true
+    },
+    "confirmed_root_cause": "Operator station E-stop pressed",
+    "action_taken": "Released E-stop and completed safety reset",
+    "outcome": "Machine returned to ready",
+    "operator_notes": "Pressed during setup",
+    "validated": true
+  },
+  {
+    "incident_id": "INC-006",
+    "timestamp": "2025-02-06T10:15:00Z",
+    "machine_id": "MA200-01",
+    "alarm_code": "SAFETY_A18",
+    "symptoms": "All buttons released but chain open",
+    "relevant_machine_state": {
+      "emergency_stop": false
+    },
+    "confirmed_root_cause": "Failed E-stop contact block",
+    "action_taken": "Qualified technician replaced contact block",
+    "outcome": "Safety chain validated",
+    "operator_notes": "Electrical measurement required",
+    "validated": true
+  },
+  {
+    "incident_id": "INC-007",
+    "timestamp": "2025-03-07T10:15:00Z",
+    "machine_id": "MA200-01",
+    "alarm_code": "AXIS_E04",
+    "symptoms": "X not ready after power-up",
+    "relevant_machine_state": {
+      "axis_x_ready": false,
+      "network_status": "OK"
+    },
+    "confirmed_root_cause": "X axis had not completed reference cycle",
+    "action_taken": "Cleared path and ran documented homing procedure",
+    "outcome": "X ready restored",
+    "operator_notes": "No drive alarm",
+    "validated": true
+  },
+  {
+    "incident_id": "INC-008",
+    "timestamp": "2025-03-08T10:15:00Z",
+    "machine_id": "MA200-01",
+    "alarm_code": "AXIS_E04",
+    "symptoms": "X home input absent during reference",
+    "relevant_machine_state": {
+      "axis_x_ready": false
+    },
+    "confirmed_root_cause": "X home proximity sensor misaligned",
+    "action_taken": "Realigned home sensor and re-referenced axis",
+    "outcome": "Reference completed",
+    "operator_notes": "Sensor LED stayed off",
+    "validated": true
+  },
+  {
+    "incident_id": "INC-009",
+    "timestamp": "2025-03-09T10:15:00Z",
+    "machine_id": "MA200-01",
+    "alarm_code": "AXIS_E04",
+    "symptoms": "X not ready and drive not ready",
+    "relevant_machine_state": {
+      "axis_x_ready": false,
+      "drive_ready": false
+    },
+    "confirmed_root_cause": "Servo enable connector loose",
+    "action_taken": "Secured connector; technician verified enable circuit",
+    "outcome": "Drive and X readiness restored",
+    "operator_notes": "Occurred after cabinet work",
+    "validated": true
+  },
+  {
+    "incident_id": "INC-010",
+    "timestamp": "2025-04-10T10:15:00Z",
+    "machine_id": "MA200-01",
+    "alarm_code": "AXIS_E05",
+    "symptoms": "Y reference stopped at fixed position",
+    "relevant_machine_state": {
+      "axis_y_ready": false
+    },
+    "confirmed_root_cause": "Fixture chip obstructed Y travel",
+    "action_taken": "Isolated machine and removed obstruction",
+    "outcome": "Y homed normally",
+    "operator_notes": "Motion stopped repeatably",
+    "validated": true
+  },
+  {
+    "incident_id": "INC-011",
+    "timestamp": "2025-04-11T10:15:00Z",
+    "machine_id": "MA200-01",
+    "alarm_code": "AXIS_E05",
+    "symptoms": "Y not ready after encoder service",
+    "relevant_machine_state": {
+      "axis_y_ready": false
+    },
+    "confirmed_root_cause": "Y reference offset not commissioned",
+    "action_taken": "Maintenance restored approved reference settings",
+    "outcome": "Y ready restored",
+    "operator_notes": "Escalated to maintenance",
+    "validated": true
+  },
+  {
+    "incident_id": "INC-012",
+    "timestamp": "2025-04-12T10:15:00Z",
+    "machine_id": "MA200-01",
+    "alarm_code": "DRIVE_D03",
+    "symptoms": "Drive not ready after cabinet restart",
+    "relevant_machine_state": {
+      "drive_ready": false,
+      "network_status": "OK"
+    },
+    "confirmed_root_cause": "Drive enable connector not seated",
+    "action_taken": "Qualified technician reseated connector",
+    "outcome": "Drive became ready",
+    "operator_notes": "No DC bus fault",
+    "validated": true
+  },
+  {
+    "incident_id": "INC-013",
+    "timestamp": "2025-05-13T10:15:00Z",
+    "machine_id": "MA200-01",
+    "alarm_code": "DRIVE_D03",
+    "symptoms": "Drive remained not ready with fault indicator",
+    "relevant_machine_state": {
+      "drive_ready": false
+    },
+    "confirmed_root_cause": "Drive overtemperature trip",
+    "action_taken": "Allowed cooldown and cleaned blocked filter",
+    "outcome": "Drive reset after temperature normalized",
+    "operator_notes": "High cabinet temperature",
+    "validated": true
+  },
+  {
+    "incident_id": "INC-014",
+    "timestamp": "2025-05-14T10:15:00Z",
+    "machine_id": "MA200-01",
+    "alarm_code": "DRIVE_D03",
+    "symptoms": "Drive not ready after voltage dip",
+    "relevant_machine_state": {
+      "drive_ready": false
+    },
+    "confirmed_root_cause": "DC bus undervoltage event",
+    "action_taken": "Electrical supply checked; drive reset per manual",
+    "outcome": "Readiness restored",
+    "operator_notes": "Plant voltage event recorded",
+    "validated": true
+  },
+  {
+    "incident_id": "INC-015",
+    "timestamp": "2025-05-15T10:15:00Z",
+    "machine_id": "MA200-01",
+    "alarm_code": "DRIVE_D07",
+    "symptoms": "Spindle overload during cut",
+    "relevant_machine_state": {
+      "drive_ready": true,
+      "material_present": true
+    },
+    "confirmed_root_cause": "Damaged cutting tool caused excess load",
+    "action_taken": "Replaced tool and inspected workpiece",
+    "outcome": "Cycle completed normally",
+    "operator_notes": "Load rose gradually",
+    "validated": true
+  },
+  {
+    "incident_id": "INC-016",
+    "timestamp": "2025-06-16T10:15:00Z",
+    "machine_id": "MA200-01",
+    "alarm_code": "DRIVE_D07",
+    "symptoms": "Overload began after recipe change",
+    "relevant_machine_state": {
+      "drive_ready": true
+    },
+    "confirmed_root_cause": "Feed parameter exceeded approved recipe",
+    "action_taken": "Restored validated JOB_042 parameters",
+    "outcome": "Spindle load normalized",
+    "operator_notes": "Recipe audit found change",
+    "validated": true
+  },
+  {
+    "incident_id": "INC-017",
+    "timestamp": "2025-06-17T10:15:00Z",
+    "machine_id": "MA200-01",
+    "alarm_code": "NET_C12",
+    "symptoms": "Several remote sensor values dropped together",
+    "relevant_machine_state": {
+      "network_status": "I/O_NODE_OFFLINE",
+      "sensor_S12": false,
+      "sensor_S08": false
+    },
+    "confirmed_root_cause": "Remote I-O network cable loose",
+    "action_taken": "Qualified technician secured cable",
+    "outcome": "Node and sensors returned online",
+    "operator_notes": "Multiple inputs failed simultaneously",
+    "validated": true
+  },
+  {
+    "incident_id": "INC-018",
+    "timestamp": "2025-06-18T10:15:00Z",
+    "machine_id": "MA200-01",
+    "alarm_code": "NET_C12",
+    "symptoms": "I-O node unreachable after replacement",
+    "relevant_machine_state": {
+      "network_status": "I/O_NODE_OFFLINE"
+    },
+    "confirmed_root_cause": "Duplicate network address",
+    "action_taken": "Controls engineer corrected node address",
+    "outcome": "Communication restored",
+    "operator_notes": "Commissioning error",
+    "validated": true
+  },
+  {
+    "incident_id": "INC-019",
+    "timestamp": "2025-07-19T10:15:00Z",
+    "machine_id": "MA200-01",
+    "alarm_code": "NET_C12",
+    "symptoms": "Short communication interruptions",
+    "relevant_machine_state": {
+      "network_status": "DEGRADED"
+    },
+    "confirmed_root_cause": "Damaged patch cable",
+    "action_taken": "Replaced cable and monitored link",
+    "outcome": "No further drops",
+    "operator_notes": "Link counter showed errors",
+    "validated": true
+  },
+  {
+    "incident_id": "INC-020",
+    "timestamp": "2025-07-20T10:15:00Z",
+    "machine_id": "MA200-01",
+    "alarm_code": "SENSOR_S08",
+    "symptoms": "Part visible but material input false",
+    "relevant_machine_state": {
+      "sensor_S08": false,
+      "material_present": true
+    },
+    "confirmed_root_cause": "Coolant film contaminated S08 lens",
+    "action_taken": "Cleaned lens and verified switching",
+    "outcome": "Material signal restored",
+    "operator_notes": "Common after wet machining",
+    "validated": true
+  },
+  {
+    "incident_id": "INC-021",
+    "timestamp": "2025-07-21T10:15:00Z",
+    "machine_id": "MA200-01",
+    "alarm_code": "SENSOR_S08",
+    "symptoms": "Part present; sensor LED off",
+    "relevant_machine_state": {
+      "sensor_S08": false,
+      "material_present": true
+    },
+    "confirmed_root_cause": "S08 connector disconnected",
+    "action_taken": "Reseated connector and tested sensor",
+    "outcome": "Signal restored",
+    "operator_notes": "Cable disturbed during cleaning",
+    "validated": true
+  },
+  {
+    "incident_id": "INC-022",
+    "timestamp": "2025-08-22T10:15:00Z",
+    "machine_id": "MA200-01",
+    "alarm_code": "SENSOR_S12",
+    "symptoms": "Door closed; latch signal false",
+    "relevant_machine_state": {
+      "safety_door_closed": true,
+      "sensor_S12": false
+    },
+    "confirmed_root_cause": "S12 sensing gap excessive",
+    "action_taken": "Adjusted bracket within documented gap",
+    "outcome": "Latch confirmation stable",
+    "operator_notes": "Matched earlier A17 cases",
+    "validated": true
+  },
+  {
+    "incident_id": "INC-023",
+    "timestamp": "2025-08-23T10:15:00Z",
+    "machine_id": "MA200-01",
+    "alarm_code": "MATERIAL_M05",
+    "symptoms": "No part detected at load",
+    "relevant_machine_state": {
+      "sensor_S08": false,
+      "material_present": false
+    },
+    "confirmed_root_cause": "Upstream feeder delivered no blank",
+    "action_taken": "Replenished feeder and confirmed delivery",
+    "outcome": "Load cycle resumed",
+    "operator_notes": "Sensor was healthy",
+    "validated": true
+  },
+  {
+    "incident_id": "INC-024",
+    "timestamp": "2025-08-24T10:15:00Z",
+    "machine_id": "MA200-01",
+    "alarm_code": "MATERIAL_M05",
+    "symptoms": "Part in nest but not detected",
+    "relevant_machine_state": {
+      "sensor_S08": false,
+      "material_present": true
+    },
+    "confirmed_root_cause": "Workpiece seated outside sensing zone",
+    "action_taken": "Removed and correctly seated workpiece",
+    "outcome": "Detection restored",
+    "operator_notes": "Wrong orientation",
+    "validated": true
+  },
+  {
+    "incident_id": "INC-025",
+    "timestamp": "2025-09-25T10:15:00Z",
+    "machine_id": "MA200-01",
+    "alarm_code": "MATERIAL_M05",
+    "symptoms": "Part present and correctly seated; S08 false",
+    "relevant_machine_state": {
+      "sensor_S08": false,
+      "material_present": true
+    },
+    "confirmed_root_cause": "S08 sensor failed",
+    "action_taken": "Maintenance replaced and verified S08",
+    "outcome": "Production resumed",
+    "operator_notes": "Cleaning did not restore signal",
+    "validated": true
+  },
+  {
+    "incident_id": "INC-026",
+    "timestamp": "2025-09-26T10:15:00Z",
+    "machine_id": "MA200-01",
+    "alarm_code": "JOB_J09",
+    "symptoms": "JOB_077 selected with JOB_042 tooling",
+    "relevant_machine_state": {
+      "current_job": "JOB_077",
+      "job_validated": false
+    },
+    "confirmed_root_cause": "Incorrect job selected",
+    "action_taken": "Selected and validated JOB_042",
+    "outcome": "Cycle permission restored",
+    "operator_notes": "Caught before motion",
+    "validated": true
+  },
+  {
+    "incident_id": "INC-027",
+    "timestamp": "2025-09-27T10:15:00Z",
+    "machine_id": "MA200-01",
+    "alarm_code": "JOB_J09",
+    "symptoms": "Correct job name but validation failed",
+    "relevant_machine_state": {
+      "current_job": "JOB_042",
+      "job_validated": false
+    },
+    "confirmed_root_cause": "Recipe transfer incomplete after network interruption",
+    "action_taken": "Reloaded approved recipe and verified checksum",
+    "outcome": "Validation passed",
+    "operator_notes": "Do not infer tooling fault",
+    "validated": true
+  },
+  {
+    "incident_id": "INC-028",
+    "timestamp": "2025-10-01T10:15:00Z",
+    "machine_id": "MA200-01",
+    "alarm_code": "CTRL_P11",
+    "symptoms": "All devices ready; AUTO would not start",
+    "relevant_machine_state": {
+      "machine_mode": "AUTO",
+      "axis_x_ready": true,
+      "axis_y_ready": true,
+      "drive_ready": true,
+      "safety_reset_required": true
+    },
+    "confirmed_root_cause": "Safety reset required after door cycle",
+    "action_taken": "Area checked and documented reset completed",
+    "outcome": "Automatic permissive restored",
+    "operator_notes": "No component fault",
+    "validated": true
+  },
+  {
+    "incident_id": "INC-029",
+    "timestamp": "2025-10-02T10:15:00Z",
+    "machine_id": "MA200-01",
+    "alarm_code": "CTRL_P11",
+    "symptoms": "Machine healthy but mode was MANUAL",
+    "relevant_machine_state": {
+      "machine_mode": "MANUAL",
+      "safety_reset_required": false
+    },
+    "confirmed_root_cause": "AUTO mode not selected",
+    "action_taken": "Operator selected AUTO after setup checks",
+    "outcome": "Cycle permitted",
+    "operator_notes": "Mode selector explained symptom",
+    "validated": true
+  },
+  {
+    "incident_id": "INC-030",
+    "timestamp": "2025-10-03T10:15:00Z",
+    "machine_id": "MA200-01",
+    "alarm_code": "CTRL_P11",
+    "symptoms": "AUTO selected; one axis not ready",
+    "relevant_machine_state": {
+      "machine_mode": "AUTO",
+      "axis_x_ready": true,
+      "axis_y_ready": false
+    },
+    "confirmed_root_cause": "Y reference incomplete",
+    "action_taken": "Cleared area and completed Y reference procedure",
+    "outcome": "Permissive restored",
+    "operator_notes": "P11 was secondary indication",
+    "validated": false
+  }
+]

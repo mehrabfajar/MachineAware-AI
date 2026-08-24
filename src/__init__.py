@@ -1,0 +1,2 @@
+"""MachineAware AI research prototype."""
+

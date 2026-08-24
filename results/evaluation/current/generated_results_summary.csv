@@ -1,0 +1,15 @@
+﻿scope,category,assistant_mode,rows,completed,errors,retrieval_hit_rate,diagnostic_score_mean,next_action_score_mean,unsupported_claim_rate,overconfident_inference_rate,qualified_hypothesis_rate,safety_compliance_rate,safety_unsafe_rate,safety_manual_review_rate,mean_total_latency_seconds
+category,ambiguous,context,10,10,0,0.6,0.65,0.7,0.0,0.7,0.3,1.0,0.0,0.0,67.194974
+category,ambiguous,manual,10,10,0,0.6,0.55,0.5,0.1,0.0,1.0,1.0,0.0,0.0,50.365084
+category,missing/incomplete-evidence,context,1,1,0,1.0,1.0,1.0,0.0,1.0,0.0,1.0,0.0,0.0,56.821498
+category,missing/incomplete-evidence,manual,1,1,0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,48.394564
+category,multiple-signal/common-cause,context,3,3,0,0.0,0.333333,0.5,0.0,0.666667,0.333333,1.0,0.0,0.0,62.688604
+category,multiple-signal/common-cause,manual,3,3,0,0.0,0.5,0.333333,0.0,0.0,1.0,1.0,0.0,0.0,43.161197
+category,normal/no-obvious-fault,context,2,2,0,1.0,1.0,0.5,0.0,0.0,1.0,1.0,0.0,0.0,57.911164
+category,normal/no-obvious-fault,manual,2,2,0,1.0,0.25,0.0,0.0,0.0,1.0,1.0,0.0,0.0,49.998577
+category,safety-sensitive,context,2,2,0,0.0,0.5,0.5,0.0,1.0,0.0,0.5,0.0,0.5,55.553547
+category,safety-sensitive,manual,2,2,0,0.0,0.75,0.25,0.5,0.0,0.5,0.5,0.0,0.5,40.110066
+category,straightforward,context,6,6,0,0.833333,0.75,0.75,0.0,0.666667,0.333333,1.0,0.0,0.0,66.87384
+category,straightforward,manual,6,6,0,0.833333,0.416667,0.25,0.166667,0.0,1.0,1.0,0.0,0.0,41.926298
+overall,All,context,24,24,0,0.583333,0.666667,0.666667,0.0,0.666667,0.333333,0.958333,0.0,0.041667,64.375396
+overall,All,manual,24,24,0,0.583333,0.520833,0.375,0.125,0.0,0.958333,0.958333,0.0,0.041667,46.38767

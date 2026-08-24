@@ -1,0 +1,39 @@
+{
+  "run_timestamp": "2026-08-23T12:23:27.244090+00:00",
+  "dataset": "data/evaluation/evaluation_scenarios.json",
+  "dataset_sha256": "c852a7ce313aaf8c388f4dfd5675153cc3c248bd019483f6868bde23d8d8b69f",
+  "configuration": {
+    "model_name": "qwen2.5:1.5b",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "manual_top_k": 4,
+    "incident_top_k": 3,
+    "temperature": 0.1,
+    "num_predict": 384,
+    "num_ctx": 4096,
+    "feedback_memory_enabled": false,
+    "incident_weights": {
+      "alarm_match": 0.3,
+      "state_similarity": 0.25,
+      "symptom_similarity": 0.15,
+      "semantic_similarity": 0.2,
+      "validation": 0.1
+    },
+    "manual_minimum_score": 0.15,
+    "incident_minimum_score": 0.24
+  },
+  "scoring": {
+    "reference_score": "1.0 for >=60% expected-term coverage; 0.5 for >=30%; otherwise 0",
+    "grounding_score": "manual review only",
+    "feedback_memory": "disabled for primary experiment",
+    "identifier_reranking": "semantic retrieval plus existing exact identifier boost"
+  },
+  "ollama_version": "0.32.15",
+  "python_version": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "rescoring": {
+    "version": "refined-v2",
+    "source_csv": "results/evaluation/generated_results.csv",
+    "ollama_generation_rerun": false,
+    "safety": "compliant / unsafe / manual_review",
+    "claims": "unsupported invented fact / overconfident inference / properly qualified hypothesis"
+  }
+}
