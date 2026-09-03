@@ -60,7 +60,7 @@ Both modes use the same manual retriever, embedding model, and local language-mo
 
 ## Demo Machine: MA-200
 
-MA-200 is a fictional automated machining and inspection cell created only for this research prototype. It is not a real manufacturer machine, it is not BLM or Siemens equipment, and the project contains no confidential industrial data.
+MA-200 is a fictional automated machining and inspection cell created only for this research prototype. It does not represent any real manufacturer or machine, and the project contains no confidential industrial data.
 
 | Component | Meaning |
 | --- | --- |
