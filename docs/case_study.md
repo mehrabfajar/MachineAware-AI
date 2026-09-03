@@ -62,7 +62,7 @@ The application has no PLC connection and cannot control or override a machine.
 
 ## Demo Environment
 
-MA-200 is a fictional automated machining and inspection cell built only for this study. It does not represent BLM, Siemens, or another manufacturer, and no confidential industrial data is used.
+MA-200 is a fictional automated machining and inspection cell built only for this study. 
 
 | State | Example meaning |
 | --- | --- |
