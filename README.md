@@ -185,7 +185,7 @@ The Streamlit application provides:
 - expandable evidence and technical details;
 - operator feedback and resolved-case validation.
 
-The application does not provide a permanent ChatGPT-style archive of every conversation. Persistent chat management is outside the research objective; session history is sufficient for interpreting follow-up questions such as “What should I check next?”
+The application does not provide a permanent archive of every conversation. Persistent chat management is outside the research objective; session history is sufficient for interpreting follow-up questions such as ‘What should I check next?’
 
 ## Example
 
