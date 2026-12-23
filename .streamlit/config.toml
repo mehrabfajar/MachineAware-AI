@@ -1,0 +1,7 @@
+[theme.light]
+primaryColor = "#2F7D6D"
+buttonRadius = "full"
+
+[theme.dark]
+primaryColor = "#4FAE99"
+buttonRadius = "full"
