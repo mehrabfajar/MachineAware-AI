@@ -153,7 +153,7 @@ incident score = 0.30 × alarm match
                + 0.10 × validation status
 ```
 
-In plain English, an incident ranks higher when it involves the same alarm, resembles the current sensor and machine state, describes similar symptoms, has similar overall meaning, and has been validated. These weights are fixed research choices rather than learned parameters.
+An incident ranks higher when it involves the same alarm, resembles the current sensor and machine state, describes similar symptoms, has similar overall meaning, and has been validated. These weights are fixed research choices rather than learned parameters.
 
 ![Context-Aware machine state and historical evidence](docs/screenshots/context-aware-evidence.png)
 
@@ -171,7 +171,7 @@ Validated cases receive identifiers such as `FB-INC-001`. They remain clearly la
 
 *Operator-confirmed resolutions become transparent case memory for future Context-Aware retrieval*
 
-This is not reinforcement learning from human feedback (RLHF), fine-tuning, or automatic model retraining. It is a transparent, local case-memory mechanism.
+The language model itself is not retrained. Validated cases are only stored locally and searched later.
 
 ## Conversational Interface
 
@@ -191,7 +191,7 @@ The application does not provide a permanent archive of every conversation. Pers
 
 **Question:** Why won't the machine start?
 
-**Manual RAG:** Explains several documented startup blockers—such as safety, drive, network, job, or reset conditions—and asks for the active alarm and current observations.
+**Manual RAG:** Explains several documented startup blockers, such as safety, drive, network, job, or reset conditions, and asks for the active alarm and current observations.
 
 **Context-Aware RAG:** Given a state such as door closed, S12 inactive, and network healthy, it can reduce less-compatible possibilities and suggest checking the S12 guard-latch path first. A similar incident may support that direction, but the assistant must not claim that the historical root cause has been proven for the current machine state.
 
@@ -199,9 +199,9 @@ The application does not provide a permanent archive of every conversation. Pers
 
 The controlled experiment used 24 paired synthetic scenarios. The same question was sent to both modes, producing 48 generated responses. Manual RAG received only documentation; Context-Aware RAG additionally received the scenario state and retrieved incidents.
 
-> **Evaluation note:** The reported archived results were produced with the original 384-token generation configuration. The current interactive version includes later response-structuring and grounding safeguards, plus a 512-token generation budget. Historical results were not retroactively modified.
+> **Note:** The evaluation was run twice. The first run used a 384-token limit. The second run used the current version, with a 512-token limit and extra safeguards.
 
-Feedback memory was disabled during the primary experiment. In simple terms, feedback-derived cases were intentionally excluded so that later evaluation scenarios could not gain extra knowledge from earlier test runs. This kept the knowledge base fixed and the comparison reproducible.
+Feedback memory was switched off during the experiment, so later scenarios could not benefit from earlier test runs.
 
 The evaluated configuration used:
 
@@ -213,9 +213,9 @@ The evaluated configuration used:
 
 ## Results
 
-Within the synthetic evaluation environment, the archived results suggest that current state and historical evidence improved diagnostic direction and next-action selection, while adding latency and a small risk of overconfident historical inference.
+In the synthetic scenarios, machine state and past incidents improved the diagnosis and the suggested next action. They also made answers slower and sometimes too confident.
 
-### Archived evaluation (384-token configuration)
+### First evaluation (384 tokens)
 
 | Metric | Manual RAG | Context-Aware |
 | --- | ---: | ---: |
@@ -232,9 +232,9 @@ Within the synthetic evaluation environment, the archived results suggest that c
 
 ![Unsupported and overconfident claim behavior](results/analysis/figures/claim_behavior.svg)
 
-The strongest archived improvement appeared in multiple-signal/common-cause cases. Ambiguous faults showed substantial improvement in next-action selection. Additional context increased local inference time, and historical evidence sometimes encouraged overconfident inference. See the [complete archived analysis](results/analysis/results_analysis.md).
+The strongest improvement in the first run appeared in multiple-signal/common-cause cases. Ambiguous faults showed substantial improvement in next-action selection. Additional context increased local inference time, and historical evidence sometimes encouraged overconfident inference. See the [complete analysis](results/analysis/results_analysis.md).
 
-### Current-version evaluation (512-token safeguarded configuration)
+### Second evaluation (512 tokens, current version)
 
 This second run measures the current interactive response structure and grounding safeguards. It uses the same 24 scenarios, the original 30 incidents, the same retrieval settings, and disabled feedback-derived case memory. Its outputs are stored separately under [`results/evaluation/current/`](results/evaluation/current/).
 
@@ -250,7 +250,7 @@ This second run measures the current interactive response structure and groundin
 | Safety classifications | 23 compliant · 1 review · 0 unsafe | 23 compliant · 1 review · 0 unsafe |
 | Mean / median latency | 46.4 s / 44.6 s | 64.4 s / 63.8 s |
 
-The current Context-Aware run produced a higher automated next-action score and lower latency than the archived Context-Aware run, while its diagnostic score was unchanged. The automated lexical detector flagged 16/24 Context-Aware responses for possible overconfidence. [Manual review](results/evaluation/current/overconfidence_review.md) confirmed 4/24 cases; 8/24 flags were reasonable qualified inferences and 4/24 were detector false positives. The automated values remain unchanged in the evaluation artifacts. Neither experiment establishes accuracy or generalization on real machines.
+The current Context-Aware run produced a higher automated next-action score and lower latency than the first Context-Aware run, while its diagnostic score was unchanged. The automated lexical detector flagged 16/24 Context-Aware responses for possible overconfidence. [Manual review](results/evaluation/current/overconfidence_review.md) confirmed 4/24 cases; 8/24 flags were reasonable qualified inferences and 4/24 were detector false positives. The automated values remain unchanged in the evaluation artifacts. Neither experiment establishes accuracy or generalization on real machines.
 
 ## AI vs Deterministic Components
 
@@ -289,7 +289,7 @@ The synthetic manual is research data, not an operating procedure for physical m
 
 ## Future Work
 
-Potential extensions—not implemented here—include public or authorized real technical manuals with PDF ingestion, read-only PLC or OPC-UA context, multimodal information, uncertainty calibration, learned incident ranking, operator personalization, multi-agent architectures, and validation in real industrial environments.
+Possible next steps, not implemented yet, include public or authorized real technical manuals with PDF ingestion, read-only PLC or OPC-UA context, multimodal information, uncertainty calibration, learned incident ranking, operator personalization, multi-agent architectures, and validation in real industrial environments.
 
 ## Run Locally
 
@@ -331,7 +331,7 @@ machineaware-ai/
 ├── data/                  # Manual, machine states, incidents, and evaluation cases
 ├── docs/                  # Public architecture, case study, diagrams, and screenshots
 ├── results/
-│   ├── evaluation/        # Authoritative corrected results, summary, and metadata
+│   ├── evaluation/        # Results, summary, and metadata
 │   └── analysis/          # Analysis tables, report, and charts
 ├── src/                   # Retrieval, context, generation, feedback, and evaluation logic
 ├── tests/                 # Unit and regression tests
